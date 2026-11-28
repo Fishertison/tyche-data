@@ -1,13 +1,13 @@
 {
- "as_of": "2026-11-28T07:33:09+00:00",
+ "as_of": "2026-11-28T19:54:24+00:00",
  "stale": false,
  "basis": 10000,
  "inception": "2026-09-17",
  "tracks": {
   "apollo": {
-   "value": 12604.76,
+   "value": 12593.01,
    "cash": -0.0,
-   "return_pct": 26.05,
+   "return_pct": 25.93,
    "positions": [
     {
      "symbol": "BRK-B",
@@ -29,7 +29,7 @@
      "entry": 524.51,
      "price": 492.85,
      "value": 4970.41,
-     "weight": 39.4,
+     "weight": 39.5,
      "source": "owner directive",
      "note": "Owner view: Microsoft's quantum computing work is a near-term option on top of its cloud business.",
      "horizon_days": 0,
@@ -40,9 +40,9 @@
      "side": "long",
      "shares": 0.032998,
      "entry": 80151.3,
-     "price": 59641.09,
-     "value": 1968.05,
-     "weight": 15.6,
+     "price": 59284.91,
+     "value": 1956.3,
+     "weight": 15.5,
      "source": "owner directive",
      "note": "Owner view: Wednesday's Fed rate decision will probably scare the market, so BTC is cut to 20%.",
      "horizon_days": 0,
@@ -51,9 +51,9 @@
    ]
   },
   "tyche": {
-   "value": 12604.76,
+   "value": 12593.01,
    "cash": -0.0,
-   "return_pct": 26.05,
+   "return_pct": 25.93,
    "positions": [
     {
      "symbol": "BRK-B",
@@ -75,7 +75,7 @@
      "entry": 524.51,
      "price": 492.85,
      "value": 4970.41,
-     "weight": 39.4,
+     "weight": 39.5,
      "source": "owner directive",
      "note": "Owner view: Microsoft's quantum computing work is a near-term option on top of its cloud business.",
      "horizon_days": 0,
@@ -86,9 +86,9 @@
      "side": "long",
      "shares": 0.032998,
      "entry": 80151.3,
-     "price": 59641.09,
-     "value": 1968.05,
-     "weight": 15.6,
+     "price": 59284.91,
+     "value": 1956.3,
+     "weight": 15.5,
      "source": "owner directive",
      "note": "Owner view: Wednesday's Fed rate decision will probably scare the market, so BTC is cut to 20%.",
      "horizon_days": 0,
@@ -109,9 +109,9 @@
    "return_pct": -1.75
   },
   "BTC-USD": {
-   "value": 7820.28,
-   "price": 59641.09,
-   "return_pct": -21.8
+   "value": 7773.57,
+   "price": 59284.91,
+   "return_pct": -22.26
   }
  },
  "assumptions": "whole shares where the money covers one, remainder fractional; no commissions or slippage; market holidays not modelled"
