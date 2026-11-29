@@ -1,13 +1,13 @@
 {
- "as_of": "2026-11-28T19:54:24+00:00",
+ "as_of": "2026-11-29T07:07:34+00:00",
  "stale": false,
  "basis": 10000,
  "inception": "2026-09-17",
  "tracks": {
   "apollo": {
-   "value": 12593.01,
+   "value": 12596.35,
    "cash": -0.0,
-   "return_pct": 25.93,
+   "return_pct": 25.96,
    "positions": [
     {
      "symbol": "BRK-B",
@@ -40,9 +40,9 @@
      "side": "long",
      "shares": 0.032998,
      "entry": 80151.3,
-     "price": 59284.91,
-     "value": 1956.3,
-     "weight": 15.5,
+     "price": 59386.16,
+     "value": 1959.64,
+     "weight": 15.6,
      "source": "owner directive",
      "note": "Owner view: Wednesday's Fed rate decision will probably scare the market, so BTC is cut to 20%.",
      "horizon_days": 0,
@@ -51,9 +51,9 @@
    ]
   },
   "tyche": {
-   "value": 12593.01,
+   "value": 12596.35,
    "cash": -0.0,
-   "return_pct": 25.93,
+   "return_pct": 25.96,
    "positions": [
     {
      "symbol": "BRK-B",
@@ -86,9 +86,9 @@
      "side": "long",
      "shares": 0.032998,
      "entry": 80151.3,
-     "price": 59284.91,
-     "value": 1956.3,
-     "weight": 15.5,
+     "price": 59386.16,
+     "value": 1959.64,
+     "weight": 15.6,
      "source": "owner directive",
      "note": "Owner view: Wednesday's Fed rate decision will probably scare the market, so BTC is cut to 20%.",
      "horizon_days": 0,
@@ -109,9 +109,9 @@
    "return_pct": -1.75
   },
   "BTC-USD": {
-   "value": 7773.57,
-   "price": 59284.91,
-   "return_pct": -22.26
+   "value": 7786.85,
+   "price": 59386.16,
+   "return_pct": -22.13
   }
  },
  "assumptions": "whole shares where the money covers one, remainder fractional; no commissions or slippage; market holidays not modelled"
