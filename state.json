@@ -1,13 +1,13 @@
 {
- "as_of": "2026-11-29T20:23:19+00:00",
+ "as_of": "2026-11-30T07:55:57+00:00",
  "stale": false,
  "basis": 10000,
  "inception": "2026-09-17",
  "tracks": {
   "apollo": {
-   "value": 12622.53,
+   "value": 12603.1,
    "cash": -0.0,
-   "return_pct": 26.23,
+   "return_pct": 26.03,
    "positions": [
     {
      "symbol": "BRK-B",
@@ -16,7 +16,7 @@
      "entry": 542.19,
      "price": 580.79,
      "value": 5666.3,
-     "weight": 44.9,
+     "weight": 45.0,
      "source": "owner directive",
      "note": "Owner view: cash pile, insurance float and little tech exposure let Berkshire ride out an AI-bubble pop.",
      "horizon_days": 0,
@@ -40,9 +40,9 @@
      "side": "long",
      "shares": 0.032998,
      "entry": 80151.3,
-     "price": 60179.64,
-     "value": 1985.82,
-     "weight": 15.7,
+     "price": 59590.58,
+     "value": 1966.39,
+     "weight": 15.6,
      "source": "owner directive",
      "note": "Owner view: Wednesday's Fed rate decision will probably scare the market, so BTC is cut to 20%.",
      "horizon_days": 0,
@@ -51,9 +51,9 @@
    ]
   },
   "tyche": {
-   "value": 12622.53,
+   "value": 12603.1,
    "cash": -0.0,
-   "return_pct": 26.23,
+   "return_pct": 26.03,
    "positions": [
     {
      "symbol": "BRK-B",
@@ -62,7 +62,7 @@
      "entry": 542.19,
      "price": 580.79,
      "value": 5666.3,
-     "weight": 44.9,
+     "weight": 45.0,
      "source": "owner directive",
      "note": "Owner view: cash pile, insurance float and little tech exposure let Berkshire ride out an AI-bubble pop.",
      "horizon_days": 0,
@@ -86,9 +86,9 @@
      "side": "long",
      "shares": 0.032998,
      "entry": 80151.3,
-     "price": 60179.64,
-     "value": 1985.82,
-     "weight": 15.7,
+     "price": 59590.58,
+     "value": 1966.39,
+     "weight": 15.6,
      "source": "owner directive",
      "note": "Owner view: Wednesday's Fed rate decision will probably scare the market, so BTC is cut to 20%.",
      "horizon_days": 0,
@@ -109,9 +109,9 @@
    "return_pct": -1.75
   },
   "BTC-USD": {
-   "value": 7890.89,
-   "price": 60179.64,
-   "return_pct": -21.09
+   "value": 7813.65,
+   "price": 59590.58,
+   "return_pct": -21.86
   }
  },
  "assumptions": "whole shares where the money covers one, remainder fractional; no commissions or slippage; market holidays not modelled"
