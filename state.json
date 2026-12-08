@@ -1,22 +1,22 @@
 {
- "as_of": "2026-12-07T07:49:22+00:00",
+ "as_of": "2026-12-08T01:49:30+00:00",
  "stale": false,
  "basis": 10000,
  "inception": "2026-09-17",
  "tracks": {
   "apollo": {
-   "value": 11792.84,
+   "value": 11790.87,
    "cash": -0.0,
-   "return_pct": 17.93,
+   "return_pct": 17.91,
    "positions": [
     {
      "symbol": "BRK-B",
      "side": "long",
      "shares": 9.756187,
      "entry": 542.19,
-     "price": 581.95,
-     "value": 5677.61,
-     "weight": 48.1,
+     "price": 576.28,
+     "value": 5622.3,
+     "weight": 47.7,
      "source": "owner directive",
      "note": "Owner view: cash pile, insurance float and little tech exposure let Berkshire ride out an AI-bubble pop.",
      "horizon_days": 0,
@@ -27,9 +27,9 @@
      "side": "long",
      "shares": 10.085045,
      "entry": 524.51,
-     "price": 450.0,
-     "value": 4538.27,
-     "weight": 38.5,
+     "price": 458.57,
+     "value": 4624.7,
+     "weight": 39.2,
      "source": "owner directive",
      "note": "Owner view: Microsoft's quantum computing work is a near-term option on top of its cloud business.",
      "horizon_days": 0,
@@ -40,9 +40,9 @@
      "side": "long",
      "shares": 0.032998,
      "entry": 80151.3,
-     "price": 47789.14,
-     "value": 1576.96,
-     "weight": 13.4,
+     "price": 46786.63,
+     "value": 1543.88,
+     "weight": 13.1,
      "source": "owner directive",
      "note": "Owner view: Wednesday's Fed rate decision will probably scare the market, so BTC is cut to 20%.",
      "horizon_days": 0,
@@ -51,18 +51,18 @@
    ]
   },
   "tyche": {
-   "value": 11792.84,
+   "value": 11790.87,
    "cash": -0.0,
-   "return_pct": 17.93,
+   "return_pct": 17.91,
    "positions": [
     {
      "symbol": "BRK-B",
      "side": "long",
      "shares": 9.756187,
      "entry": 542.19,
-     "price": 581.95,
-     "value": 5677.61,
-     "weight": 48.1,
+     "price": 576.28,
+     "value": 5622.3,
+     "weight": 47.7,
      "source": "owner directive",
      "note": "Owner view: cash pile, insurance float and little tech exposure let Berkshire ride out an AI-bubble pop.",
      "horizon_days": 0,
@@ -73,9 +73,9 @@
      "side": "long",
      "shares": 10.085045,
      "entry": 524.51,
-     "price": 450.0,
-     "value": 4538.27,
-     "weight": 38.5,
+     "price": 458.57,
+     "value": 4624.7,
+     "weight": 39.2,
      "source": "owner directive",
      "note": "Owner view: Microsoft's quantum computing work is a near-term option on top of its cloud business.",
      "horizon_days": 0,
@@ -86,9 +86,9 @@
      "side": "long",
      "shares": 0.032998,
      "entry": 80151.3,
-     "price": 47789.14,
-     "value": 1576.96,
-     "weight": 13.4,
+     "price": 46786.63,
+     "value": 1543.88,
+     "weight": 13.1,
      "source": "owner directive",
      "note": "Owner view: Wednesday's Fed rate decision will probably scare the market, so BTC is cut to 20%.",
      "horizon_days": 0,
@@ -99,19 +99,19 @@
  },
  "benchmarks": {
   "^GSPC": {
-   "value": 9574.08,
-   "price": 7297.07,
-   "return_pct": -4.26
+   "value": 9476.3,
+   "price": 7222.54,
+   "return_pct": -5.24
   },
   "^DJI": {
-   "value": 9822.48,
-   "price": 50760.79,
-   "return_pct": -1.78
+   "value": 9756.66,
+   "price": 50420.61,
+   "return_pct": -2.43
   },
   "BTC-USD": {
-   "value": 6266.22,
-   "price": 47789.14,
-   "return_pct": -37.34
+   "value": 6134.77,
+   "price": 46786.63,
+   "return_pct": -38.65
   }
  },
  "assumptions": "whole shares where the money covers one, remainder fractional; no commissions or slippage; market holidays not modelled"
