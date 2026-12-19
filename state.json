@@ -1,13 +1,13 @@
 {
- "as_of": "2026-12-19T04:55:05+00:00",
+ "as_of": "2026-12-19T11:51:53+00:00",
  "stale": false,
  "basis": 10000,
  "inception": "2026-09-17",
  "tracks": {
   "apollo": {
-   "value": 11727.55,
+   "value": 11738.99,
    "cash": -0.0,
-   "return_pct": 17.28,
+   "return_pct": 17.39,
    "positions": [
     {
      "symbol": "BRK-B",
@@ -29,7 +29,7 @@
      "entry": 524.51,
      "price": 452.15,
      "value": 4559.95,
-     "weight": 38.9,
+     "weight": 38.8,
      "source": "owner directive",
      "note": "Owner view: Microsoft's quantum computing work is a near-term option on top of its cloud business.",
      "horizon_days": 0,
@@ -40,9 +40,9 @@
      "side": "long",
      "shares": 0.032998,
      "entry": 80151.3,
-     "price": 46862.43,
-     "value": 1546.38,
-     "weight": 13.2,
+     "price": 47209.01,
+     "value": 1557.82,
+     "weight": 13.3,
      "source": "owner directive",
      "note": "Owner view: Wednesday's Fed rate decision will probably scare the market, so BTC is cut to 20%.",
      "horizon_days": 0,
@@ -51,9 +51,9 @@
    ]
   },
   "tyche": {
-   "value": 11727.55,
+   "value": 11738.99,
    "cash": -0.0,
-   "return_pct": 17.28,
+   "return_pct": 17.39,
    "positions": [
     {
      "symbol": "BRK-B",
@@ -75,7 +75,7 @@
      "entry": 524.51,
      "price": 452.15,
      "value": 4559.95,
-     "weight": 38.9,
+     "weight": 38.8,
      "source": "owner directive",
      "note": "Owner view: Microsoft's quantum computing work is a near-term option on top of its cloud business.",
      "horizon_days": 0,
@@ -86,9 +86,9 @@
      "side": "long",
      "shares": 0.032998,
      "entry": 80151.3,
-     "price": 46862.43,
-     "value": 1546.38,
-     "weight": 13.2,
+     "price": 47209.01,
+     "value": 1557.82,
+     "weight": 13.3,
      "source": "owner directive",
      "note": "Owner view: Wednesday's Fed rate decision will probably scare the market, so BTC is cut to 20%.",
      "horizon_days": 0,
@@ -104,14 +104,14 @@
    "return_pct": -4.2
   },
   "^DJI": {
-   "value": 9592.95,
-   "price": 49574.6,
+   "value": 9592.96,
+   "price": 49574.63,
    "return_pct": -4.07
   },
   "BTC-USD": {
-   "value": 6144.71,
-   "price": 46862.43,
-   "return_pct": -38.55
+   "value": 6190.15,
+   "price": 47209.01,
+   "return_pct": -38.1
   }
  },
  "assumptions": "whole shares where the money covers one, remainder fractional; no commissions or slippage; market holidays not modelled"
