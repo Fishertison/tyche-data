@@ -1,13 +1,13 @@
 {
- "as_of": "2026-12-31T23:25:17+00:00",
+ "as_of": "2027-01-01T06:32:52+00:00",
  "stale": false,
  "basis": 10000,
  "inception": "2026-09-17",
  "tracks": {
   "apollo": {
-   "value": 11963.34,
+   "value": 11967.86,
    "cash": -0.0,
-   "return_pct": 19.63,
+   "return_pct": 19.68,
    "positions": [
     {
      "symbol": "BRK-B",
@@ -29,7 +29,7 @@
      "entry": 524.51,
      "price": 457.31,
      "value": 4611.99,
-     "weight": 38.6,
+     "weight": 38.5,
      "source": "owner directive",
      "note": "Owner view: Microsoft's quantum computing work is a near-term option on top of its cloud business.",
      "horizon_days": 0,
@@ -40,8 +40,8 @@
      "side": "long",
      "shares": 0.032998,
      "entry": 80151.3,
-     "price": 49225.87,
-     "value": 1624.37,
+     "price": 49362.75,
+     "value": 1628.88,
      "weight": 13.6,
      "source": "owner directive",
      "note": "Owner view: Wednesday's Fed rate decision will probably scare the market, so BTC is cut to 20%.",
@@ -51,9 +51,9 @@
    ]
   },
   "tyche": {
-   "value": 11963.34,
+   "value": 11967.86,
    "cash": -0.0,
-   "return_pct": 19.63,
+   "return_pct": 19.68,
    "positions": [
     {
      "symbol": "BRK-B",
@@ -75,7 +75,7 @@
      "entry": 524.51,
      "price": 457.31,
      "value": 4611.99,
-     "weight": 38.6,
+     "weight": 38.5,
      "source": "owner directive",
      "note": "Owner view: Microsoft's quantum computing work is a near-term option on top of its cloud business.",
      "horizon_days": 0,
@@ -86,8 +86,8 @@
      "side": "long",
      "shares": 0.032998,
      "entry": 80151.3,
-     "price": 49225.87,
-     "value": 1624.37,
+     "price": 49362.75,
+     "value": 1628.88,
      "weight": 13.6,
      "source": "owner directive",
      "note": "Owner view: Wednesday's Fed rate decision will probably scare the market, so BTC is cut to 20%.",
@@ -109,9 +109,9 @@
    "return_pct": -4.17
   },
   "BTC-USD": {
-   "value": 6454.61,
-   "price": 49225.87,
-   "return_pct": -35.45
+   "value": 6472.56,
+   "price": 49362.75,
+   "return_pct": -35.27
   }
  },
  "assumptions": "whole shares where the money covers one, remainder fractional; no commissions or slippage; market holidays not modelled"
